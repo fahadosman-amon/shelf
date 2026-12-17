@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shelf — Your AI Is Only as Good as the Knowledge It Draws From</title>
+  <meta name="description" content="Shelf Cortex transforms fragmented enterprise documents into a structured, contextualized, governed AI Data Layer—delivering trusted answers for people and AI agents." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23FFFFFF'/%3E%3Cpolygon points='8,6 27,6 24,11 5,11' fill='%23EA852A'/%3E%3Cpolygon points='8,13.5 27,13.5 24,18.5 5,18.5' fill='%23579AD6'/%3E%3Cpolygon points='8,21 27,21 24,26 5,26' fill='%23E62E25'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Institutional Recognition Strip -->
+  <div class="announcement-bar" role="region" aria-label="Analyst recognition">
+    <div class="announcement-inner">
+      <span class="announcement-tag">2026 Gartner® Leader</span>
+      <span>Shelf named a Leader in the 2026 Gartner® Magic Quadrant™ for Customer Service Knowledge Management Systems.</span>
+      <a class="announcement-link" href="#industry-recognition">See recognition</a>
+    </div>
+  </div>
+
+  <!-- Primary Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="Shelf home">
+        <img src="assets/shelf-logo.jpg" alt="Shelf" class="brand-logo-img" />
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#case-studies">Case Studies</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#industry-recognition">Recognition</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://shelf.io" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Login</a>
+        <a href="#talk-to-expert" class="btn btn-primary" id="nav-cta-btn">Talk to an Expert</a>
+      </div>
+
+      <button type="button" class="mobile-menu-btn" id="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+      <a href="#case-studies">Case Studies</a>
+      <a href="#solutions">Solutions</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#industry-recognition">Recognition</a>
+      <a href="#talk-to-expert">Talk to an Expert</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- SECTION 1: HERO + EMBEDDED TALK TO AN EXPERT FORM ABOVE THE FOLD -->
+    <section class="hero-section" id="talk-to-expert">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-eyebrow">Shelf Cortex · AI Data Layer &amp; Enterprise Knowledge Platform</p>
+          <h1 class="hero-title">Your AI is only as good as the knowledge it draws from.</h1>
+          <p class="hero-subtitle">
+            Outdated, conflicting, and context-free documents break AI agents and slow down teams. Shelf structures, contextualizes, and governs your enterprise knowledge so humans and AI deliver accurate answers at scale.
+          </p>
+
+          <ul class="hero-pillars">
+            <li class="hero-pillar">
+              <span class="pillar-check" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </span>
+              <span><strong>Give AI business context:</strong> Encode products, policies, terminology, and operating rules into an AI ontology.</span>
+            </li>
+            <li class="hero-pillar">
+              <span class="pillar-check" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </span>
+              <span><strong>Fix bad answers at the source:</strong> Continuously catch outdated, duplicate, and conflicting files before LLMs retrieve them.</span>
+            </li>
+            <li class="hero-pillar">
+              <span class="pillar-check" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </span>
+              <span><strong>Scale AI with enterprise governance:</strong> Preserve permissions, ownership, and lifecycle controls across every copilot and workflow.</span>
+            </li>
+          </ul>
+
+          <div class="hero-trust-strip" aria-label="Enterprise customers">
+            <p class="hero-trust-label">Powering governed knowledge for leading enterprises</p>
+            <div class="logo-row">
+              <span class="brand-wordmark">amazon</span>
+              <span class="brand-wordmark">HelloFresh</span>
+              <span class="brand-wordmark caps">ROKU</span>
+              <span class="brand-wordmark serif">NESPRESSO</span>
+              <span class="brand-wordmark">KeyBank</span>
+              <span class="brand-wordmark caps">DSW</span>
+              <span class="brand-wordmark">Glovo</span>
+              <span class="brand-wordmark">American Family</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Embedded Form from https://shelf.io/talk-to-an-expert/ -->
+        <aside class="hero-form-card" id="expert-form-card" aria-labelledby="expert-form-heading">
+          <div class="form-header" id="form-header">
+            <h2 class="form-title" id="expert-form-heading">Talk to an Expert</h2>
+            <p class="form-subtitle">See how Shelf turns your enterprise files into a trusted foundation for AI agents and teams.</p>
+          </div>
+
+          <form class="expert-form" id="expert-form" novalidate>
+            <!-- Honeypot matching Shelf's form -->
+            <div class="honeypot-field" aria-hidden="true">
+              <label for="leave-empty">Leave this field empty</label>
+              <input type="text" id="leave-empty" name="leave_empty" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div class="form-field">
+              <label for="work-email">Work email<span class="required-star">*</span></label>
+              <input
+                type="email"
+                id="work-email"
+                name="work_email"
+                class="form-control"
+                placeholder="name@company.com"
+                autocomplete="email"
+                required
+              />
+              <span class="field-error" id="error-work-email">Please enter a valid work email address.</span>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-field">
+                <label for="first-name">First name<span class="required-star">*</span></label>
+                <input
+                  type="text"
+                  id="first-name"
+                  name="first_name"
+                  class="form-control"
+                  placeholder="Jordan"
+                  autocomplete="given-name"
+                  required
+                />
+                <span class="field-error" id="error-first-name">Required.</span>
+              </div>
+
+              <div class="form-field">
+                <label for="last-name">Last name<span class="required-star">*</span></label>
+                <input
+                  type="text"
+                  id="last-name"
+                  name="last_name"
+                  class="form-control"
+                  placeholder="Taylor"
+                  autocomplete="family-name"
+                  required
+                />
+                <span class="field-error" id="error-last-name">Required.</span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="company-name">Company name<span class="required-star">*</span></label>
+              <input
+                type="text"
+                id="company-name"
+                name="company_name"
+                class="form-control"
+                placeholder="Acme Enterprise"
+                autocomplete="organization"
+                required
+              />
+              <span class="field-error" id="error-company-name">Please enter your company name.</span>
+            </div>
+
+            <div class="form-field">
+              <label for="interest-select">What are you interested in?<span class="required-star">*</span></label>
+              <select id="interest-select" name="interest" class="form-control" required>
+                <option value="" disabled selected>Select a solution area…</option>
+                <option value="Shelf Cortex">Shelf Cortex</option>
+                <option value="AI Data Layer">AI Data Layer</option>
+                <option value="AI Knowledge Management Platform">AI Knowledge Management Platform</option>
+                <option value="Customer Support Solutions">Customer Support Solutions</option>
+                <option value="AI Ontology">AI Ontology</option>
+              </select>
+              <span class="field-error" id="error-interest">Please select an area of interest.</span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit" id="expert-submit-btn">
+              <span>Talk to an Expert</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+
+            <div class="form-footnote">
+              <span class="form-footnote-item">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                1-business-day response
+              </span>
+              <span class="form-footnote-item">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                No-cost POC available
+              </span>
+            </div>
+          </form>
+
+          <!-- Confirmation State -->
+          <div class="form-success" id="form-success" role="status" aria-live="polite">
+            <div class="success-badge" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <h3>Request received—we’ll be in touch shortly.</h3>
+            <p>A Shelf specialist will reach out within one business day with a tailored walkthrough and POC plan.</p>
+            <div class="success-summary" id="success-summary"></div>
+            <button type="button" class="btn btn-secondary" id="reset-form-btn">Submit another inquiry</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SECTION 2: CASE STUDIES CAROUSEL -->
+    <section class="section" id="case-studies" aria-labelledby="case-studies-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">Proven Enterprise Impact</p>
+            <h2 class="section-title" id="case-studies-heading">Measurable outcomes from governed AI knowledge</h2>
+            <p class="section-lead">See how global enterprises turn fragmented documentation into verified accuracy, faster handle times, and real GenAI adoption.</p>
+          </div>
+
+          <div class="carousel-controls" aria-label="Case study carousel controls">
+            <button type="button" class="carousel-btn" id="carousel-prev" aria-label="Previous case study">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <button type="button" class="carousel-btn" id="carousel-next" aria-label="Next case study">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Quick-Jump Case Study Selector Tabs -->
+        <div class="carousel-tabs" role="tablist" aria-label="Select a case study">
+          <button type="button" class="carousel-tab is-active" role="tab" aria-selected="true" data-slide="0" id="case-tab-0">
+            <div class="carousel-tab-meta">
+              <span>01 · Media &amp; Streaming</span>
+              <span>+154% GenAI</span>
+            </div>
+            <div class="carousel-tab-title">Leading Streaming Service</div>
+          </button>
+
+          <button type="button" class="carousel-tab" role="tab" aria-selected="false" data-slide="1" id="case-tab-1">
+            <div class="carousel-tab-meta">
+              <span>02 · Healthcare</span>
+              <span>95% FCR</span>
+            </div>
+            <div class="carousel-tab-title">Fortune 50 Healthcare Leader</div>
+          </button>
+
+          <button type="button" class="carousel-tab" role="tab" aria-selected="false" data-slide="2" id="case-tab-2">
+            <div class="carousel-tab-meta">
+              <span>03 · Retail</span>
+              <span>−7.8% AHT</span>
+            </div>
+            <div class="carousel-tab-title">DSW (Designer Shoe Warehouse)</div>
+          </button>
+        </div>
+
+        <!-- Carousel Slides -->
+        <div class="carousel-viewport" id="case-carousel" role="region" aria-roledescription="carousel" aria-label="Customer case studies">
+          <div class="carousel-track" id="carousel-track">
+            <!-- Slide 1: Leading Streaming Service -->
+            <article class="case-slide" aria-label="Case study 1 of 3: Leading Streaming Service">
+              <div class="case-visual">
+                <div class="case-industry">Media &amp; Streaming · Global Support</div>
+                <div class="case-hero-stat">
+                  <span class="stat-number">154%</span>
+                  <span class="stat-caption">Increase in agent adoption of Generative AI across customer support</span>
+                </div>
+                <div class="case-secondary-metrics">
+                  <div>
+                    <div class="secondary-metric-val">42%</div>
+                    <div class="secondary-metric-label">Faster new-hire proficiency &amp; ramp time</div>
+                  </div>
+                  <div>
+                    <div class="secondary-metric-val">GenAI-Ready</div>
+                    <div class="secondary-metric-label">Quality-assured, governed content pipeline</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="case-content">
+                <div>
+                  <div class="case-company-label">Shelf × Leading Streaming Service</div>
+                  <h3 class="case-headline">Leading Streaming Service Improves GenAI Adoption by 154% and Accelerates New-Hire Proficiency 42%</h3>
+                  <p class="case-summary">
+                    Scaling support across millions of subscribers exposed how quickly inconsistent knowledge undermines AI tools. By deploying Shelf to structure, quality-assure, and govern enterprise content, the streaming leader gave both agents and GenAI workflows reliable answers they trust on every interaction.
+                  </p>
+                </div>
+
+                <blockquote class="case-quote">
+                  <p>“Shelf has been an essential part of our transformation effort. We’re able to govern content in a way that makes it easy to provide GenAI-enabled, quality-assured information to our agents and customers.”</p>
+                  <footer>— Director of Knowledge Management, Leading Streaming Service</footer>
+                </blockquote>
+
+                <div class="case-footer">
+                  <a href="https://shelf.io/resource/case-study-shelf-x-leading-streaming-service/" target="_blank" rel="noopener noreferrer" class="case-read-link">
+                    <span>Read full case study</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                  </a>
+                  <span class="case-counter">01 / 03</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Slide 2: Fortune 50 Healthcare Leader -->
+            <article class="case-slide" aria-label="Case study 2 of 3: Fortune 50 Healthcare Leader">
+              <div class="case-visual tone-teal">
+                <div class="case-industry">Healthcare · Fortune 50 Enterprise</div>
+                <div class="case-hero-stat">
+                  <span class="stat-number">95%</span>
+                  <span class="stat-caption">First contact resolution achieved—an all-time organizational high</span>
+                </div>
+                <div class="case-secondary-metrics">
+                  <div>
+                    <div class="secondary-metric-val">All-Time High</div>
+                    <div class="secondary-metric-label">Resolution accuracy in a regulated domain</div>
+                  </div>
+                  <div>
+                    <div class="secondary-metric-val">Single Source</div>
+                    <div class="secondary-metric-label">Unified, permission-governed truth</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="case-content">
+                <div>
+                  <div class="case-company-label">Shelf × Fortune 50 Healthcare Leader</div>
+                  <h3 class="case-headline">Fortune 50 Healthcare Leader Reaches 95% First Contact Resolution—an All-Time High</h3>
+                  <p class="case-summary">
+                    In regulated healthcare operations, wrong or outdated policy answers create immediate member friction and compliance exposure. This Fortune 50 healthcare enterprise consolidated fragmented SOPs into Shelf’s governed knowledge foundation—giving frontline teams and AI reliable, auditable guidance on the first call.
+                  </p>
+                </div>
+
+                <ul class="case-highlights">
+                  <li>
+                    <span class="pillar-check" aria-hidden="true">
+                      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    </span>
+                    <span><strong>Regulated precision:</strong> Enforced review cycles, ownership, and strict role-based permissions across sensitive healthcare policies.</span>
+                  </li>
+                  <li>
+                    <span class="pillar-check" aria-hidden="true">
+                      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    </span>
+                    <span><strong>Eliminated conflicting guidance:</strong> Replaced scattered document repositories with structured, contextualized answers ready for AI automation.</span>
+                  </li>
+                </ul>
+
+                <div class="case-footer">
+                  <a href="https://shelf.io/resource/case-study-shelf-x-healthcare-leader/" target="_blank" rel="noopener noreferrer" class="case-read-link">
+                    <span>Read full case study</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                  </a>
+                  <span class="case-counter">02 / 03</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Slide 3: DSW -->
+            <article class="case-slide" aria-label="Case study 3 of 3: DSW">
+              <div class="case-visual tone-slate">
+                <div class="case-industry">Retail · 500+ US Locations</div>
+                <div class="case-hero-stat">
+                  <span class="stat-number">7.8%</span>
+                  <span class="stat-caption">Reduction in average handle time (−20 seconds) in just one year</span>
+                </div>
+                <div class="case-secondary-metrics">
+                  <div>
+                    <div class="secondary-metric-val">$780K</div>
+                    <div class="secondary-metric-label">Annual efficiency ROI (39 FTE equivalent)</div>
+                  </div>
+                  <div>
+                    <div class="secondary-metric-val">500+</div>
+                    <div class="secondary-metric-label">Associates enabled with drag-and-drop rollout</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="case-content">
+                <div>
+                  <div class="case-company-label">Shelf × DSW (Designer Shoe Warehouse)</div>
+                  <h3 class="case-headline">DSW Reduces Average Handle Time Nearly 8% in Just 1 Year Across 500 Associates</h3>
+                  <p class="case-summary">
+                    To handle surging e-commerce volume without adding yet another disconnected tool to 15 existing systems, DSW migrated 500 PDFs into Shelf and converted dense procedures into guided decision trees—boosting both voice and written CSAT while streamlining new-hire training.
+                  </p>
+                </div>
+
+                <blockquote class="case-quote">
+                  <p>“Our average handle time has improved 20 seconds one year after implementation that we attribute to Shelf. In the contact center world, even 2 seconds is a big improvement.”</p>
+                  <footer>— Stacy Ross-Fox, Senior Manager of Customer Service, DSW</footer>
+                </blockquote>
+
+                <div class="case-footer">
+                  <a href="https://shelf.io/resource/dsw-reduces-handle-time-nearly-8-in-just-1-year/" target="_blank" rel="noopener noreferrer" class="case-read-link">
+                    <span>Read full case study</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                  </a>
+                  <span class="case-counter">03 / 03</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: SHELF SOLUTIONS -->
+    <section class="section section-alt section-solutions" id="solutions" aria-labelledby="solutions-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">Shelf Solutions</p>
+            <h2 class="section-title" id="solutions-heading">One governed foundation. Two ways to deploy.</h2>
+            <p class="section-lead">Whether you need a complete enterprise knowledge platform for business teams or an API-first AI Data Layer beneath your existing AI stack, Shelf Cortex powers both.</p>
+          </div>
+        </div>
+
+        <div class="solutions-grid">
+          <!-- Solution 1: AI Knowledge Management -->
+          <article class="solution-card">
+            <div>
+              <div class="solution-audience">For Business, Support &amp; KM Teams</div>
+              <h3 class="solution-title">AI Knowledge Management</h3>
+              <p class="solution-desc">
+                Give teams a unified, effortless way to author, govern, find, and use enterprise knowledge—while Cortex automatically structures and enriches that same content for AI copilots and automation.
+              </p>
+              <ul class="solution-list">
+                <li>
+                  <span class="pillar-check" aria-hidden="true">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  </span>
+                  <span><strong>Embedded Answer Assist:</strong> Surface trusted answers and decision trees directly inside Salesforce, Zendesk, Genesys, and CCaaS desktops.</span>
+                </li>
+                <li>
+                  <span class="pillar-check" aria-hidden="true">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  </span>
+                  <span><strong>Content Intelligence &amp; Lifecycle:</strong> Automated verification queues, empty-search reporting, and duplicate cleanup at enterprise scale.</span>
+                </li>
+                <li>
+                  <span class="pillar-check" aria-hidden="true">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  </span>
+                  <span><strong>Built for Humans + AI:</strong> Every update made by SMEs immediately improves agent search, self-service portals, and downstream AI answers.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="solution-footer">
+              <span class="solution-tag">Powered by Shelf Cortex</span>
+              <button type="button" class="btn btn-secondary solution-cta" data-interest="AI Knowledge Management Platform">
+                Explore AI KM →
+              </button>
+            </div>
+          </article>
+
+          <!-- Solution 2: AI Data Layer -->
+          <article class="solution-card is-technical">
+            <div>
+              <div class="solution-audience">For AI, Data &amp; Engineering Teams</div>
+              <h3 class="solution-title">AI Data Layer (Cortex as a Service)</h3>
+              <p class="solution-desc">
+                Fix hallucinations and retrieval failures at the source. Deploy Shelf Cortex beneath the RAG pipelines, copilots, and agentic systems you already own to deliver structured, contextualized, quality-assured data.
+              </p>
+              <ul class="solution-list">
+                <li>
+                  <span class="pillar-check" aria-hidden="true">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  </span>
+                  <span><strong>AI Ontology &amp; Digital Twin:</strong> 20+ prebuilt and custom enrichments capture products, policies, regions, and business relationships.</span>
+                </li>
+                <li>
+                  <span class="pillar-check" aria-hidden="true">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  </span>
+                  <span><strong>Automated Data QA Pipelines:</strong> Detect outdated, conflicting, and low-signal documents before raw chunks poison your vector store.</span>
+                </li>
+                <li>
+                  <span class="pillar-check" aria-hidden="true">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  </span>
+                  <span><strong>APIs, SDKs &amp; RBAC Governance:</strong> Connect via developer portal and enforce document-level permissions across every LLM query.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="solution-footer">
+              <span class="solution-tag">APIs · SDKs · Prebuilt Connectors</span>
+              <button type="button" class="btn btn-primary solution-cta" data-interest="AI Data Layer">
+                Explore AI Data Layer →
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Four Foundational Capabilities Strip -->
+        <div class="outcomes-strip" aria-label="Core platform outcomes">
+          <div class="outcome-item">
+            <div class="outcome-index">01</div>
+            <h3>Easier to manage &amp; find</h3>
+            <p>Eliminate fragmented folders, weak findability, and manual maintenance across sprawling repositories.</p>
+          </div>
+          <div class="outcome-item">
+            <div class="outcome-index">02</div>
+            <h3>Answers people &amp; AI trust</h3>
+            <p>Rich structure and verified context give employees, customers, and models consistent responses.</p>
+          </div>
+          <div class="outcome-item">
+            <div class="outcome-index">03</div>
+            <h3>Governance at scale</h3>
+            <p>Reuse enterprise knowledge across copilots and agents while preserving strict permissions and ownership.</p>
+          </div>
+          <div class="outcome-item">
+            <div class="outcome-index">04</div>
+            <h3>Foundation for automation</h3>
+            <p>Reliable underlying knowledge creates the accuracy needed to automate work with less human review.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: HOW IT WORKS (INTERACTIVE 4-STEP PIPELINE) -->
+    <section class="section" id="how-it-works" aria-labelledby="how-it-works-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">How Shelf Cortex Works</p>
+            <h2 class="section-title" id="how-it-works-heading">Turn raw enterprise files into AI-ready intelligence</h2>
+            <p class="section-lead">Raw chunking and prompt tuning can’t fix broken source data. Select each stage below to see how Cortex continuously prepares knowledge for accurate AI reasoning.</p>
+          </div>
+        </div>
+
+        <div class="pipeline-layout">
+          <div class="pipeline-steps" role="tablist" aria-label="How Shelf Cortex works stages">
+            <button type="button" class="pipeline-step is-active" role="tab" aria-selected="true" data-stage="0" id="stage-tab-0">
+              <span class="step-num">01</span>
+              <div>
+                <h3 class="step-title">Translate + Structure</h3>
+                <p class="step-desc">Convert PDFs, wikis, SharePoint files, and scattered enterprise sources into clean, machine-interpretable structures.</p>
+              </div>
+            </button>
+
+            <button type="button" class="pipeline-step" role="tab" aria-selected="false" data-stage="1" id="stage-tab-1">
+              <span class="step-num">02</span>
+              <div>
+                <h3 class="step-title">Add Business Context</h3>
+                <p class="step-desc">Layer company-specific meaning—products, policies, terminology, markets, and operating rules—into an AI ontology.</p>
+              </div>
+            </button>
+
+            <button type="button" class="pipeline-step" role="tab" aria-selected="false" data-stage="2" id="stage-tab-2">
+              <span class="step-num">03</span>
+              <div>
+                <h3 class="step-title">Govern</h3>
+                <p class="step-desc">Apply granular permissions, access controls, publishing approvals, and lifecycle ownership required by complex enterprises.</p>
+              </div>
+            </button>
+
+            <button type="button" class="pipeline-step" role="tab" aria-selected="false" data-stage="3" id="stage-tab-3">
+              <span class="step-num">04</span>
+              <div>
+                <h3 class="step-title">Continuously Improve</h3>
+                <p class="step-desc">Proactively flag outdated, duplicate, conflicting, and incomplete knowledge as policies and products evolve.</p>
+              </div>
+            </button>
+          </div>
+
+          <!-- Dynamic Live Pipeline Visualizer -->
+          <div class="pipeline-stage" id="pipeline-stage" role="tabpanel" aria-live="polite">
+            <div>
+              <div class="stage-header">
+                <span class="stage-badge" id="stage-badge">STAGE 01 · TRANSLATE + STRUCTURE</span>
+                <span class="stage-status" id="stage-status">● Cortex Ingestion Active</span>
+              </div>
+
+              <div class="stage-body">
+                <h3 id="stage-heading">Normalize unstructured files into AI-readable knowledge units</h3>
+                <p id="stage-copy">Cortex ingests messy PDFs, tables, and legacy docs through prebuilt connectors—preserving document hierarchy and stripping layout noise before retrieval.</p>
+
+                <div class="stage-comparison">
+                  <div class="stage-block">
+                    <div class="stage-block-label">
+                      <span id="stage-input-label">Raw Enterprise Input</span>
+                      <span id="stage-input-meta">Unstructured</span>
+                    </div>
+                    <pre class="stage-code" id="stage-input-code"></pre>
+                  </div>
+
+                  <div class="stage-block is-output">
+                    <div class="stage-block-label">
+                      <span id="stage-output-label">Shelf Cortex Output</span>
+                      <span id="stage-output-meta">Verified &amp; Structured</span>
+                    </div>
+                    <pre class="stage-code" id="stage-output-code"></pre>
+                    <div class="stage-tags" id="stage-tags"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="stage-footer">
+              <span id="stage-impact"><strong>Result:</strong> Clean semantic units ready for deterministic retrieval.</span>
+              <button type="button" class="btn btn-secondary solution-cta" data-interest="Shelf Cortex" style="padding: 8px 14px; font-size: 13px;">See live demo</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: INDUSTRY RECOGNITION & VERIFIED PROOF -->
+    <section class="section section-alt" id="industry-recognition" aria-labelledby="recognition-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">Industry Recognition</p>
+            <h2 class="section-title" id="recognition-heading">Consistently recognized by analysts and enterprise buyers</h2>
+            <p class="section-lead">Independently validated across analyst evaluations and 140+ verified customer reviews for accuracy, rapid deployment, and enterprise governance.</p>
+          </div>
+        </div>
+
+        <div class="recognition-grid">
+          <div class="awards-grid">
+            <article class="award-card">
+              <span class="award-org">Gartner® · 2026</span>
+              <h3>Magic Quadrant™ Leader</h3>
+              <p>Named a Leader in the 2026 Gartner® Magic Quadrant™ for Customer Service Knowledge Management Systems.</p>
+            </article>
+
+            <article class="award-card">
+              <span class="award-org">IDC MarketScape</span>
+              <h3>IDC Recognized Leader</h3>
+              <p>Recognized for enterprise-grade AI knowledge governance, ontology enrichment, and scalable retrieval architecture.</p>
+            </article>
+
+            <article class="award-card">
+              <span class="award-org">Gartner Digital Markets</span>
+              <h3>Top-Rated Enterprise Platform</h3>
+              <p>Praised by contact center and IT leaders for fast CCaaS integration, multi-language support, and measurable AHT reduction.</p>
+            </article>
+
+            <article class="award-card">
+              <span class="award-org">G2 Enterprise</span>
+              <h3>High Performer &amp; Users Love Us</h3>
+              <p>99% of G2 reviewers rate Shelf 4 or 5 stars for search precision, Content Intelligence, and ease of administration.</p>
+            </article>
+          </div>
+
+          <!-- Real G2 Rating Distribution from shelf.io -->
+          <aside class="g2-card" aria-label="G2 customer rating summary">
+            <div class="g2-top">
+              <div>
+                <div class="g2-score">4.7<span style="font-size: 22px; color: #94a3b8; font-weight: 600;"> / 5</span></div>
+                <div class="g2-stars" aria-label="4.7 out of 5 stars">★★★★★</div>
+                <div class="g2-meta">141 verified reviews on G2</div>
+              </div>
+              <span class="g2-pill">G2 Verified</span>
+            </div>
+
+            <div class="rating-bars" aria-label="Rating breakdown">
+              <div class="rating-row">
+                <span>5★</span>
+                <div class="bar-track"><div class="bar-fill" style="width: 85.1%;"></div></div>
+                <span>120</span>
+              </div>
+              <div class="rating-row">
+                <span>4★</span>
+                <div class="bar-track"><div class="bar-fill" style="width: 14.2%;"></div></div>
+                <span>20</span>
+              </div>
+              <div class="rating-row">
+                <span>3★</span>
+                <div class="bar-track"><div class="bar-fill" style="width: 0.7%;"></div></div>
+                <span>1</span>
+              </div>
+              <div class="rating-row">
+                <span>2★</span>
+                <div class="bar-track"><div class="bar-fill" style="width: 0%;"></div></div>
+                <span>0</span>
+              </div>
+              <div class="rating-row">
+                <span>1★</span>
+                <div class="bar-track"><div class="bar-fill" style="width: 0%;"></div></div>
+                <span>0</span>
+              </div>
+            </div>
+
+            <div class="g2-footer">
+              99.3% of verified enterprise reviewers rate Shelf 4 or 5 stars.
+            </div>
+          </aside>
+        </div>
+
+        <!-- Verified Customer Quotes -->
+        <div class="quotes-grid" aria-label="Customer testimonials">
+          <article class="quote-card">
+            <div>
+              <div class="quote-source">Gartner Digital Markets</div>
+              <p class="quote-text">“Shelf has provided us with a solution to our knowledge needs. We now have a single source of truth that our advisors can look to when helping customers. Shelf is easy to use for both advisors and administrators.”</p>
+            </div>
+            <div class="quote-author">
+              <strong>Brandon Dudley</strong>
+              <span>Training &amp; Content Manager, Roku</span>
+            </div>
+          </article>
+
+          <article class="quote-card">
+            <div>
+              <div class="quote-source">Gartner Digital Markets</div>
+              <p class="quote-text">“The Shelf solution is superb! We achieved a 25% reduction in average handling time in the first three months of going live with Shelf.”</p>
+            </div>
+            <div class="quote-author">
+              <strong>Mark Comber</strong>
+              <span>Continuous Improvement Manager, Credit Management Services</span>
+            </div>
+          </article>
+
+          <article class="quote-card">
+            <div>
+              <div class="quote-source">G2 Verified Review</div>
+              <p class="quote-text">“Shelf is knowledge retrieval and management as it should be. Search Copilot has significantly reduced time spent by our agents looking for answers, and Content Intelligence ensures information is relevant and accurate.”</p>
+            </div>
+            <div class="quote-author">
+              <strong>Sean Gaynor</strong>
+              <span>UPCIC</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing Conversion Banner -->
+    <section class="closing-cta" aria-labelledby="closing-cta-heading">
+      <div class="container closing-cta-inner">
+        <div>
+          <h2 id="closing-cta-heading">Ready to build AI on knowledge you can trust?</h2>
+          <p>Talk with a Shelf architect to audit your enterprise knowledge readiness and scope a no-cost proof of concept.</p>
+        </div>
+        <div class="closing-cta-actions">
+          <button type="button" class="btn btn-on-dark solution-cta" data-interest="Shelf Cortex">
+            Talk to an Expert ↑
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Enterprise Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#top" class="brand-logo footer-brand" aria-label="Shelf home">
+            <img src="assets/shelf-logo.jpg" alt="Shelf" class="brand-logo-img footer-logo-img" />
+          </a>
+          <div class="footer-offices">
+            <div><strong>New York</strong> · 276 Fifth Ave, Ste 794, NY 10001</div>
+            <div><strong>San Francisco</strong> · 447 Sutter St, Ste 450, CA 94108</div>
+            <div><strong>Warsaw</strong> · Prosta 20, Warsaw 00-850</div>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="#how-it-works">Shelf Cortex</a></li>
+            <li><a href="#how-it-works">AI Ontology</a></li>
+            <li><a href="#solutions">Integrations</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Solutions</h4>
+          <ul>
+            <li><a href="#solutions">AI Knowledge Management</a></li>
+            <li><a href="#solutions">AI Data Layer</a></li>
+            <li><a href="#solutions">Customer Support</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Proof</h4>
+          <ul>
+            <li><a href="#case-studies">Streaming Case Study</a></li>
+            <li><a href="#case-studies">Healthcare Case Study</a></li>
+            <li><a href="#case-studies">DSW Case Study</a></li>
+            <li><a href="#industry-recognition">Analyst Recognition</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="https://shelf.io" target="_blank" rel="noopener noreferrer">About Shelf</a></li>
+            <li><a href="https://shelf.io/talk-to-an-expert/" target="_blank" rel="noopener noreferrer">Talk to an Expert</a></li>
+            <li><a href="https://shelf.io" target="_blank" rel="noopener noreferrer">Trust Center</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Gemshelf Inc. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="https://shelf.io" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+          <a href="https://shelf.io" target="_blank" rel="noopener noreferrer">Terms of Service</a>
+          <a href="https://shelf.io" target="_blank" rel="noopener noreferrer">AI Terms</a>
+          <a href="https://shelf.io" target="_blank" rel="noopener noreferrer">Trust Center</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
